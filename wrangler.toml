@@ -3,6 +3,10 @@ main = "worker/index.ts"
 compatibility_date = "2026-11-28"
 compatibility_flags = ["nodejs_compat"]
 
+routes = [
+  { pattern = "notion-icon.joojen.com", zone_name = "joojen.com" }
+]
+
 [assets]
 directory = "./dist"
 binding = "ASSETS"
