@@ -14,8 +14,8 @@ const TYPES = [
 ]
 
 const COLORS = [
-  ['red', '#e5484d'], ['blue', '#3b82f6'], ['yellow', '#eab308'], ['green', '#22c55e'],
-  ['purple', '#a855f7'], ['pink', '#ec4899'], ['fuchsia', '#d946ef'], ['grey', '#6b7280'],
+  ['red', '#cf5659'], ['blue', '#5AA9E6'], ['yellow', '#DBAD6A'], ['green', '#5FBB97'],
+  ['purple', '#E099FF'], ['pink', '#EA5D97'], ['fuchsia', '#93627F'], ['grey', '#565557'],
 ] as const
 
 const TEMPLATES = [
