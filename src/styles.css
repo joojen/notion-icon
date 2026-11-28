@@ -1,0 +1,119 @@
+:root {
+  --bg: #f7f8fa;
+  --panel: #ffffff;
+  --text: #1f2329;
+  --muted: #8a8f98;
+  --border: #e5e7eb;
+  --accent: #e5484d;
+  --accent-soft: #fff1f2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app { max-width: 1080px; margin: 0 auto; padding: 48px 20px 32px; }
+
+header { text-align: center; margin-bottom: 40px; }
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+header h1 { font-size: 36px; margin: 16px 0 8px; letter-spacing: -1px; }
+header p { color: var(--muted); margin: 0; font-size: 15px; }
+
+.grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; align-items: start; }
+@media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.03);
+}
+.panel h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); margin: 24px 0 12px; }
+.panel h2:first-child { margin-top: 0; }
+
+.types { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.type {
+  text-align: left;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  transition: .15s;
+  font-family: inherit;
+}
+.type:hover { border-color: #c9ccd1; }
+.type.active { border-color: var(--accent); background: var(--accent-soft); }
+.type strong { display: block; font-size: 14px; }
+.type span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+.form { display: grid; gap: 12px; }
+.form label { font-size: 13px; font-weight: 600; display: grid; gap: 6px; }
+.form input, .form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #fff;
+}
+.form input:focus, .form select:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+.muted { color: var(--muted); font-weight: 400; font-size: 12px; }
+
+.colors { display: flex; flex-wrap: wrap; gap: 10px; }
+.color { width: 32px; height: 32px; border-radius: 50%; border: 3px solid #fff; cursor: pointer; box-shadow: 0 0 0 1px var(--border); }
+.color.active { box-shadow: 0 0 0 2px var(--text); }
+
+.templates { display: flex; flex-wrap: wrap; gap: 8px; }
+.templates button {
+  padding: 8px 12px; border: 1px solid var(--border); border-radius: 999px;
+  background: #fff; cursor: pointer; font-size: 13px; font-family: inherit;
+}
+.templates button:hover { border-color: var(--accent); color: var(--accent); }
+
+.preview-box {
+  background: #f1f2f4;
+  border-radius: 12px;
+  padding: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+.preview-box img { width: 128px; height: 128px; object-fit: contain; }
+
+.link-row { display: flex; gap: 8px; }
+.link-row input {
+  flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid var(--border);
+  border-radius: 8px; font-size: 12px; font-family: ui-monospace, monospace; background: #fafafa;
+}
+.copy {
+  padding: 10px 18px; border: none; border-radius: 8px; background: var(--accent);
+  color: #fff; font-weight: 600; cursor: pointer; font-family: inherit; white-space: nowrap;
+}
+.copy:hover { background: #d93a3f; }
+
+.guide { margin-top: 24px; padding: 16px; background: #f9fafb; border-radius: 10px; }
+.guide h3 { margin: 0 0 8px; font-size: 14px; }
+.guide ol { margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.9; }
+.guide p { margin: 10px 0 0; }
+
+footer { text-align: center; margin-top: 32px; color: var(--muted); font-size: 13px; display: flex; gap: 10px; justify-content: center; }
+footer a { color: var(--accent); text-decoration: none; }
